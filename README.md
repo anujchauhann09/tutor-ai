@@ -20,13 +20,13 @@
 ## 🚀 Demo
 
 <p align="center">
-  <a href="https://codetutorai.vercel.app/">
+  <a href="https://tutoraiweb.vercel.app/">
     <img src="https://raw.githubusercontent.com/anujchauhann09/tutor-ai/main/frontend/public/logo.png" alt="Tutor AI Logo" width="150" height="150">
   </a>
 </p>
 
 **Ask any programming question and get expert guidance with formatted code examples**  
-🔗 **Live Site:** [tutorai.vercel.app](https://tutorai.vercel.app/)
+🔗 **Live Site:** [tutoraiweb.vercel.app](https://tutoraiweb.vercel.app/)
 
 ## 🛠️ Tech Stack
 
